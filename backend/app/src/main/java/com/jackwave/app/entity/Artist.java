@@ -17,6 +17,9 @@ public class Artist {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(name = "jamendo_id", nullable = false, unique = true)
+    private Long jamendoId;
+
     @Column(nullable = false)
     private String name;
 

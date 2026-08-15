@@ -20,6 +20,9 @@ public class Song {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(name = "jamendo_id", nullable = false, unique = true)
+    private Long jamendoId;
+
     @Column(nullable = false)
     private String title;
 
@@ -34,7 +37,7 @@ public class Song {
     @Column(nullable = false)
     private String audioUrl;
     private String coverUrl;
-    private String duration;
+    private Integer duration;
 
     @OneToMany(mappedBy = "song")
     private List<PlaylistSong> playlist = new ArrayList<>();
