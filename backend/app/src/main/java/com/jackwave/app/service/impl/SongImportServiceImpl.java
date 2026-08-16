@@ -10,6 +10,7 @@ import com.jackwave.app.repository.SongRepository;
 import com.jackwave.app.service.JamendoService;
 import com.jackwave.app.service.SongImportService;
 import jakarta.transaction.Transactional;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;

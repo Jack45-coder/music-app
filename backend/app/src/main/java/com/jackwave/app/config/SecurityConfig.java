@@ -13,7 +13,10 @@ public class SecurityConfig {
         http
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/api/jamendo/**").permitAll()
+                        .requestMatchers(
+                                "/api/songs/**",
+                                "/api/jamendo/**"
+                        ).permitAll()
                         .anyRequest().authenticated()
                 );
 
